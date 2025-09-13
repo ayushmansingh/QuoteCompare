@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Comparison Results</title>
+  <style>
+    body { font-family: sans-serif; margin: 40px; }
+    .container { border: 1px solid #ccc; padding: 20px; border-radius: 5px; }
+    .quote-data { white-space: pre-wrap; }
+    .comparison { margin-top: 20px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Comparison Results</h1>
+  <div class="container">
+    <h2>MakeMyTrip Quote</h2>
+    <div class="quote-data">
+      <strong>Price:</strong> {{ mmt_data.price }}<br>
+      <strong>Itinerary:</strong> {{ mmt_data.itinerary }}
+    </div>
+  </div>
+  <div class="container" style="margin-top: 20px;">
+    <h2>Competitor Quote</h2>
+    <div class="quote-data">
+      <strong>Price:</strong> {{ other_data.price }}<br>
+      <strong>Itinerary:</strong> {{ other_data.itinerary }}
+    </div>
+  </div>
+  <div class="comparison">
+    <h2>Comparison</h2>
+    <p>{{ comparison_result }}</p>
+  </div>
+  <a href="/">Compare Again</a>
+</body>
+</html>

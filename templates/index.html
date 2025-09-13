@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>PDF Comparison Tool</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 40px;
+    }
+    h1 {
+      text-align: center;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      border: 1px solid #ccc;
+      padding: 20px;
+      border-radius: 5px;
+    }
+    .file-input {
+      border: 1px solid #ccc;
+      padding: 10px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>PDF Quote Comparison</h1>
+  <form action="/upload" method="post" enctype="multipart/form-data">
+    <div>
+      <label for="mmt_pdf">MakeMyTrip PDF:</label>
+      <input type="file" id="mmt_pdf" name="mmt_pdf" accept="application/pdf" required class="file-input">
+    </div>
+    <div>
+      <label for="other_pdf">Competitor PDF:</label>
+      <input type="file" id="other_pdf" name="other_pdf" accept="application/pdf" required class="file-input">
+    </div>
+    <button type="submit">Compare</button>
+  </form>
+</body>
+</html>
